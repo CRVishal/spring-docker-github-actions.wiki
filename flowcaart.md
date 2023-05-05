@@ -11,22 +11,16 @@ graph TD;
  
 ```
 
-
 ```mermaid
-sequenceDiagram
-    participant User-1
-    participant User-2
-    participant Pracsoft
-    participant MSSQL Database
-    participant Lifeforce Web Application
-    participant Lifeforce Database
-    participant Clinicalsync
-    participant Uam Embedded Database
-    participant Embedded Sync Database
-    User-1->>Pracsoft: Books Appointment Offline
-    User-2->>Lifeforce Web Application: Books Appointment Online
-    viewscreen->>iframe: html & javascript
-    iframe->>dotcom: iframe ready
-    dotcom->>iframe: set mermaid data on iframe
-    iframe->>iframe: render mermaid
+flowchart TB
+    subgraph one
+    A[User]--Books Appointment Offline-->B[Pracsoft];
+    B-->C[MSSQL Database]
+    end
+    subgraph two
+    b1-->b2
+    end
+    subgraph three
+    c1-->c2
+    end
 ```
