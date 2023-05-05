@@ -21,10 +21,11 @@ flowchart TD
     D[User]--Books Appointment Online-->E[Lifeforce Digital Application]
     E-->F[Lifeforce Database]
     end
-    subgraph ClinicalSync Operation
+    subgraph ClinicalSync
     G[ClinicalSync]--Storing or fetching initial.properties-->H[Uam Database];
     G--Reading/Writing Data-->I[SyncDatabase];
     end
+flowchart TD
     G--read/write medical records-->C;
     G--read/write medical records-->F;
 ```
