@@ -14,11 +14,17 @@ graph TD;
 
 ```mermaid
 sequenceDiagram
-    participant dotcom
-    participant iframe
-    participant viewscreen
-    dotcom->>iframe: loads html w/ iframe url
-    iframe->>viewscreen: request template
+    participant User-1
+    participant User-2
+    participant Pracsoft
+    participant MSSQL Database
+    participant Lifeforce Web Application
+    participant Lifeforce Database
+    participant Clinicalsync
+    participant Uam Embedded Database
+    participant Embedded Sync Database
+    User-1->>Pracsoft: Books Appointment Offline
+    User-2->>Lifeforce Web Application: Books Appointment Online
     viewscreen->>iframe: html & javascript
     iframe->>dotcom: iframe ready
     dotcom->>iframe: set mermaid data on iframe
