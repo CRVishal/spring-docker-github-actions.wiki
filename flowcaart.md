@@ -1,5 +1,5 @@
 ```mermaid
-graph LR;
+graph TD;
     A[User]--Books Appointment Offline-->B[Pracsoft]
     B-->C[MSSQL Database];
     D[User]--Books Appointment Online-->E[Lifeforce Digital Application];
@@ -12,7 +12,7 @@ graph LR;
 ```
 
 ```mermaid
-flowchart TD
+flowchart LR
     subgraph Offlne Mode
     A[User]--Books Appointment Offline-->B[Pracsoft];
     B-->C[MSSQL Database]
@@ -25,12 +25,6 @@ flowchart TD
     G[ClinicalSync]--Storing or fetching initial.properties-->H[Uam Database];
     G--Reading/Writing Data-->I[SyncDatabase];
     end
-    subgraph from web to Pracsoft
-    G--read medical records-->F;
-    G--write medical records-->C;
-    end
-    subgraph from Pracsoft to Web
-    G--read medical records-->C;
-    G--write medical records-->F;
-    end
+    G--read/write medical records-->F;
+    G--read/write medical records-->C;
 ```
