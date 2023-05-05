@@ -4,5 +4,7 @@ graph TD;
     B-->C[MSSQL Database];
     D[User]--Books Appointment Online-->E[Lifeforce Digital Application];
     E-->f[Lifeforce Database];
+    G[ClinicalSync]--Storing or fetching initial.properties-->h[Uam Database];
+    g--Reading/Writing Data-->i[SyncDatabase];
  
 ```
