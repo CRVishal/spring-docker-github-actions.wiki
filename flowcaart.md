@@ -35,7 +35,7 @@ flowchart LR
 ===================================================================================
 
 ```mermaid
-flowchart LR
+flowchart TD
     subgraph Offlne Mode
     A[User]--Books Appointment Offline-->B[Pracsoft];
     B-->C[MSSQL Database]
