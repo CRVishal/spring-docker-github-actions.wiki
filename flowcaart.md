@@ -6,5 +6,7 @@ graph TD;
     E-->f[Lifeforce Database];
     G[ClinicalSync]--Storing or fetching initial.properties-->h[Uam Database];
     g--Reading/Writing Data-->i[SyncDatabase];
+    g--read/write medical records-->c;
+    g--read/write medical records-->f;
  
 ```
