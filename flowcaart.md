@@ -13,15 +13,15 @@ graph TD;
 
 ```mermaid
 flowchart TD
-    subgraph one
+    subgraph Offlne Mode
     A[User]--Books Appointment Offline-->B[Pracsoft];
     B-->C[MSSQL Database]
     end
-    subgraph two
+    subgraph Online Mode
     D[User]--Books Appointment Online-->E[Lifeforce Digital Application]
     E-->F[Lifeforce Database]
     end
-    subgraph three
+    subgraph ClinicalSync Operation
     G[ClinicalSync]--Storing or fetching initial.properties-->H[Uam Database];
     G--Reading/Writing Data-->I[SyncDatabase];
     end
