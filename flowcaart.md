@@ -12,7 +12,7 @@ graph TD;
 ```
 
 ```mermaid
-flowchart TB
+flowchart TD
     subgraph one
     A[User]--Books Appointment Offline-->B[Pracsoft];
     B-->C[MSSQL Database]
