@@ -25,4 +25,6 @@ flowchart TD
     G[ClinicalSync]--Storing or fetching initial.properties-->H[Uam Database];
     G--Reading/Writing Data-->I[SyncDatabase];
     end
+    G--read/write medical records-->C;
+    G--read/write medical records-->F;
 ```
