@@ -1,7 +1,7 @@
 ```mermaid
 graph TD;
 A[Pracsoft]--Some Word-->B[mssql];
-B-->C;
+A-->C;
 ```
 
 ```mermaid
