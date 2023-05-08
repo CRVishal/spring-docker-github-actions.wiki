@@ -12,3 +12,8 @@ A-->B;
 graph RL;
 A-->B;
 ```
+
+```mermaid
+graph DT;
+A-->B;
+```
