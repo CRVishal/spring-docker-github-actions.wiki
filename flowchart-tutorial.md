@@ -1,3 +1,4 @@
 ```mermaid
-A-->B
+graph TD;
+A-->B;
 ```
