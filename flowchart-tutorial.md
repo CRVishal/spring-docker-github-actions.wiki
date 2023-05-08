@@ -1,6 +1,6 @@
 ```mermaid
 graph TD;
-A-->B;
+A--Some Word-->B;
 ```
 
 ```mermaid
@@ -13,7 +13,3 @@ graph RL;
 A-->B;
 ```
 
-```mermaid
-graph DT;
-A-->B;
-```
